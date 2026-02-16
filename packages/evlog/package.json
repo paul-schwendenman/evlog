@@ -75,6 +75,10 @@
     "./browser": {
       "types": "./dist/browser.d.mts",
       "import": "./dist/browser.mjs"
+    },
+    "./sveltekit": {
+      "types": "./dist/sveltekit/index.d.mts",
+      "import": "./dist/sveltekit/index.mjs"
     }
   },
   "main": "./dist/index.mjs",
@@ -119,6 +123,9 @@
       ],
       "browser": [
         "./dist/browser.d.mts"
+      ],
+      "sveltekit": [
+        "./dist/sveltekit/index.d.mts"
       ]
     }
   },
@@ -154,6 +161,7 @@
   },
   "peerDependencies": {
     "@nuxt/kit": "^4.3.1",
+    "@sveltejs/kit": "^2.0.0",
     "h3": "^1.15.5",
     "nitropack": "^2.13.1",
     "ofetch": "^1.5.1",
@@ -161,6 +169,9 @@
   },
   "peerDependenciesMeta": {
     "@nuxt/kit": {
+      "optional": true
+    },
+    "@sveltejs/kit": {
       "optional": true
     },
     "h3": {

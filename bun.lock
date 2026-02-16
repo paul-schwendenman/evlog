@@ -1,5 +1,6 @@
 {
   "lockfileVersion": 1,
+  "configVersion": 0,
   "workspaces": {
     "": {
       "name": "evlog-monorepo",
@@ -127,7 +128,7 @@
     },
     "packages/evlog": {
       "name": "evlog",
-      "version": "1.8.0",
+      "version": "1.9.0",
       "devDependencies": {
         "@nuxt/devtools": "^3.1.1",
         "@nuxt/schema": "^4.3.1",
@@ -145,6 +146,7 @@
       },
       "peerDependencies": {
         "@nuxt/kit": "^4.3.1",
+        "@sveltejs/kit": "^2.0.0",
         "h3": "^1.15.5",
         "nitro": "^3.0.1-alpha.2",
         "nitropack": "^2.13.1",
@@ -152,6 +154,7 @@
       },
       "optionalPeers": [
         "@nuxt/kit",
+        "@sveltejs/kit",
         "h3",
         "nitro",
         "nitropack",
@@ -160,7 +163,7 @@
     },
     "packages/nuxthub": {
       "name": "@evlog/nuxthub",
-      "version": "0.0.1-alpha.15",
+      "version": "1.0.0",
       "devDependencies": {
         "@nuxt/module-builder": "^1.0.2",
         "evlog": "workspace:*",
@@ -169,7 +172,7 @@
       "peerDependencies": {
         "@nuxthub/core": "^0.10.6",
         "drizzle-orm": ">=0.45.1",
-        "evlog": "^1.7.0",
+        "evlog": "^1.9.0",
       },
     },
   },

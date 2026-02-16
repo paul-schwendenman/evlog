@@ -30,6 +30,7 @@ export default defineConfig({
     'enrichers': 'src/enrichers/index.ts',
     'pipeline': 'src/pipeline.ts',
     'browser': 'src/browser.ts',
+    'sveltekit/index': 'src/sveltekit/index.ts',
   },
   format: 'esm',
   dts: true,
@@ -53,5 +54,6 @@ export default defineConfig({
     'ofetch',
     'h3',
     'ufo',
+    '@sveltejs/kit',
   ],
 })
